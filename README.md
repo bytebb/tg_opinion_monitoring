@@ -54,5 +54,3 @@ Python · Telethon · pandas · numpy · transformers / torch (RuBERT) · senten
 - `tg_raw.csv` / `tg_with_sentiment.csv` / `tg_with_topics.csv` — корпус с разметкой;
 - `sent_bar.png`, `sent_over_time.png`, `top_terms.png`, `wordcloud.png` — визуализации;
 - `report_telegram.pptx` — итоговая презентация с выводами и рекомендациями.
-
-> ⚠️ Конфиденциальные данные (`.env`, файлы сессии `.session`, выгрузки `outputs_*`) исключены из репозитория через `.gitignore`.
